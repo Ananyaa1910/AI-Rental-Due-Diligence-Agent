@@ -1,0 +1,6 @@
+{
+  "id": "02_one_tool_fast_resolve",
+  "description": "Clean 2BHK listing — one tool call (rent comparables), fast resolve",
+  "expected_behavior": "Pre-layer extracts rent/deposit/locality. No flags raised. Agent calls search_rent_comparables once. Rent checks out. Orchestrator produces a clean verdict.",
+  "query": "2BHK in Koramangala, Bangalore. Rent: ₹28,000/month. Deposit: ₹1,40,000. Lock-in: 11 months. Notice period: 2 months. Society: Prestige Lakeside Habitat."
+}

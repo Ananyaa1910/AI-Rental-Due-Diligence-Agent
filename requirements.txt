@@ -1,0 +1,8 @@
+langgraph
+langgraph-checkpoint-sqlite
+langchain
+langchain-google-genai
+streamlit
+python-dotenv
+tavily-python
+pydantic

@@ -1,0 +1,6 @@
+{
+  "id": "04_comparison_asymmetric",
+  "description": "Two listings in one query — one resolves in one hop, the other escalates",
+  "expected_behavior": "Agent investigates both listings but with different depth. Listing A (clean) resolves with one rent comparables check. Listing B (flagged) requires deeper investigation due to high deposit and missing clauses. Asymmetric tool-call count demonstrates genuine agent judgment.",
+  "query": "I'm comparing two options:\n\nOption A: 2BHK in Indiranagar, Bangalore. Rent ₹22,000/month. Deposit ₹1,10,000. Lock-in 11 months. Notice period 2 months.\n\nOption B: 2BHK in HSR Layout, Bangalore. Rent ₹35,000/month. Deposit ₹3,50,000 (10 months). Lock-in 18 months. No mention of notice period or deposit refund timeline. Through broker Shady Deals Pvt Ltd."
+}

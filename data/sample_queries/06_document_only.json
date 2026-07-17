@@ -1,0 +1,6 @@
+{
+  "id": "06_document_only",
+  "description": "Pasted agreement clause — explain what it means. Pre-layer runs, agent needs zero tool calls.",
+  "expected_behavior": "Pre-layer extracts lock-in period and detects non-refundable deposit pattern. Agent answers directly from general knowledge (what the clause means, whether it's normal). Zero tool calls. Orchestrator stitches flags + explanation.",
+  "query": "My rental agreement has this clause:\n\n\"The Lessee agrees to a lock-in period of 18 months from the date of commencement. In the event of early termination by the Lessee, the security deposit of Rs. 2,00,000 (Two Lakhs) shall be deemed non-refundable and forfeited in full. The Lessee shall further be liable to pay a penalty equivalent to three months' rent. All maintenance, repairs, and upkeep of the premises, including structural repairs, shall be the sole responsibility of the Lessee.\"\n\nWhat does this mean? Is any of this unusual?"
+}

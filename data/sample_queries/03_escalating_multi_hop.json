@@ -1,0 +1,6 @@
+{
+  "id": "03_escalating_multi_hop",
+  "description": "Listing with stacking flags — high deposit ratio, missing exit clause, rent possibly above market. Should trigger 2-3 tool calls, possibly ending in search_entity_reputation.",
+  "expected_behavior": "Pre-layer flags: high deposit ratio (10x), long lock-in (24 months), missing notice period, maintenance shifted to tenant. Agent calls search_rent_comparables (rent likely above market), then may call search_entity_reputation (due to stacking flags). 2-3 tool calls total.",
+  "query": "3BHK in Andheri East, Mumbai. Rent ₹55,000/month. Deposit: ₹5,50,000 (10 months deposit). Lock-in period: 2 years. Broker: QuickDeal Realty. Builder: Sunshine Heights, Maharashtra. Agreement says tenant responsible for all maintenance and repairs including structural repairs. Termination can be done at any time by the landlord without notice."
+}

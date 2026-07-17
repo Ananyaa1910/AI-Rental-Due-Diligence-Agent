@@ -1,0 +1,6 @@
+{
+  "id": "01_zero_tool_calls",
+  "description": "General knowledge question — direct answer, no tool calls expected",
+  "expected_behavior": "Agent answers directly from general knowledge. Zero tool calls. Orchestrator still runs for output consistency.",
+  "query": "Is a 3-year lock-in normal for a rental in India?"
+}

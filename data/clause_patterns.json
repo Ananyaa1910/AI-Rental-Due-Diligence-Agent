@@ -1,0 +1,44 @@
+[
+  {
+    "pattern_name": "unusually_long_lockin",
+    "detection_hint": "lock[- ]?in.{0,30}(\\d+)\\s*(year|month|yr|mo)",
+    "severity": "high",
+    "plain_language_explanation": "A lock-in period longer than 11-12 months is unusual for residential rentals in most Indian cities. It limits your ability to leave early without penalty. Typical agreements use 6-11 months. If the lock-in exceeds 12 months, clarify the exact penalty for early exit and whether it's negotiable."
+  },
+  {
+    "pattern_name": "non_refundable_deposit",
+    "detection_hint": "non[- ]?refundable|not\\s+refund|deposit.*forfeit|forfeit.*deposit|no\\s+refund.*deposit",
+    "severity": "high",
+    "plain_language_explanation": "Security deposits in India are almost always refundable at the end of the lease, minus legitimate deductions for damage. Language suggesting the deposit is 'non-refundable' or can be 'forfeited' is a significant red flag — this is not standard practice and worth pushing back on or seeking legal advice."
+  },
+  {
+    "pattern_name": "maintenance_shifted_to_tenant",
+    "detection_hint": "tenant.*responsible.*all\\s+maintenance|tenant.*bear.*repair|all\\s+repair.*tenant|structural.*repair.*tenant|major.*repair.*tenant",
+    "severity": "medium",
+    "plain_language_explanation": "Standard practice: tenants handle minor/day-to-day maintenance (bulb replacements, small plumbing); landlords handle structural and major repairs (roof leaks, plumbing overhaul, electrical rewiring). If the agreement shifts ALL maintenance — including structural — to the tenant, that's unusual and financially risky. Clarify the split in writing."
+  },
+  {
+    "pattern_name": "vague_termination_clause",
+    "detection_hint": "terminat.*at\\s+any\\s+time|either\\s+party.*terminat.*without.*notice|cancel.*without.*reason|evict.*immediate",
+    "severity": "high",
+    "plain_language_explanation": "A termination clause that allows either party (especially the landlord) to end the agreement 'at any time' or 'without notice' is highly unusual and risky. Standard agreements require 1-3 months' written notice from either side. If the clause is vague or one-sided, negotiate explicit notice periods before signing."
+  },
+  {
+    "pattern_name": "missing_notice_period",
+    "detection_hint": null,
+    "severity": "medium",
+    "plain_language_explanation": "The agreement does not appear to mention a notice period for termination. Standard residential leases in India include a notice period (typically 1-2 months) that either party must give before ending the tenancy. Without this, you could face sudden eviction or be unable to leave without dispute. Ask for this to be added explicitly."
+  },
+  {
+    "pattern_name": "no_deposit_refund_timeline",
+    "detection_hint": null,
+    "severity": "medium",
+    "plain_language_explanation": "The agreement does not appear to specify when the security deposit will be refunded after you vacate. Without an explicit timeline (typically 30-60 days after handover), landlords can delay refund indefinitely. Ask for a specific refund date/window to be written into the agreement."
+  },
+  {
+    "pattern_name": "automatic_renewal_without_consent",
+    "detection_hint": "auto.*renew|automatic.*renew|deemed.*renew|renew.*unless.*writ",
+    "severity": "medium",
+    "plain_language_explanation": "An automatic renewal clause means the lease extends (often at a higher rent) unless you explicitly opt out in writing, sometimes with an unreasonably early deadline. This can trap you in an unwanted extension. Ensure you understand the opt-out window and that renewal terms (especially rent escalation) are clearly stated."
+  }
+]

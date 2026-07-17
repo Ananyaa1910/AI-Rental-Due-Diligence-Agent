@@ -1,0 +1,37 @@
+[
+  {
+    "project_name": "Prestige Lakeside Habitat",
+    "state": "Karnataka",
+    "rera_number": "PRM/KA/RERA/1251/310/PR/171015/000756",
+    "status": "registered",
+    "developer": "Prestige Estates Projects Ltd"
+  },
+  {
+    "project_name": "Godrej Infinity",
+    "state": "Maharashtra",
+    "rera_number": "P52100001234",
+    "status": "registered",
+    "developer": "Godrej Properties Ltd"
+  },
+  {
+    "project_name": "DLF The Crest",
+    "state": "Haryana",
+    "rera_number": "RERA-GRG-PROJ-0087-2018",
+    "status": "registered",
+    "developer": "DLF Ltd"
+  },
+  {
+    "project_name": "Sobha Dream Acres",
+    "state": "Karnataka",
+    "rera_number": "PRM/KA/RERA/1251/309/PR/180503/001803",
+    "status": "registered",
+    "developer": "Sobha Ltd"
+  },
+  {
+    "project_name": "Sunshine Heights",
+    "state": "Maharashtra",
+    "rera_number": "NOT_REGISTERED",
+    "status": "not_found",
+    "developer": "Unknown Builder Pvt Ltd"
+  }
+]

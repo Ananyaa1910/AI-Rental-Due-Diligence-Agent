@@ -1,0 +1,6 @@
+{
+  "id": "05_hitl_fires",
+  "description": "Reputation search comes back inconclusive — model calls post_verification_query — HITL approval flow exercised",
+  "expected_behavior": "Pre-layer flags high deposit. Agent calls search_rent_comparables. Then calls search_entity_reputation (because of flags), which returns inconclusive results. Agent escalates to post_verification_query as last resort. Graph pauses for HITL approval.",
+  "query": "1BHK in Electronic City Phase 2, Bangalore. Rent ₹12,000/month. Deposit: ₹1,20,000 (10x rent). Through broker: Ramesh Kumar Estates. Lock-in 6 months. The agreement mentions a non-refundable deposit clause and tenant is responsible for all repairs."
+}
